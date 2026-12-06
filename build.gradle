@@ -7,7 +7,10 @@ repositories {
 }
 
 configurations {
-	all*.exclude group: 'javax.mail'	// avoid duplicate between com.sun.mail in commons-email and javax.mail in commons-test
+    configureEach {
+        exclude group: 'javax.mail'
+        // avoid duplicate between com.sun.mail in commons-email and javax.mail in commons-test
+    }
 }
 
 dependencies {
@@ -50,7 +53,7 @@ test {
 tasks.getByName('jmhJar').doFirst() {duplicatesStrategy(DuplicatesStrategy.EXCLUDE)}
 
 wrapper {
-    gradleVersion = '9.9.2'
+    gradleVersion = '9.9.3'
 }
 
 tasks.register('publishResults', JavaExec) {
