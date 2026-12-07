@@ -34,7 +34,7 @@ jobs:
         wget --timestamping https://github.com/bourgesl/marlin-renderer/releases/download/v0_9_4_7_jdk8/marlin-0.9.4.7-Unsafe.jar >> benchmark.log 2>&1
 
     - name: Cache Gradle wrapper and dependencies
-      uses: actions/cache@v2
+      uses: actions/cache@v6
       with:
         path: |
           ~/.gradle/caches
