@@ -1,17 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "packageRules": [
-    {
-      "matchPackageNames": ["com.fasterxml.jackson.core:*"],
-      "groupName": "com.fasterxml.jackson"
-    },
-    {
-      "matchPackageNames": ["org.junit.*:*"],
-      "groupName": "org.junit"
-    },
-    {
-      "matchPackageNames": ["org.apache.commons:*", "commons-io:*"],
-      "groupName": "org.apache.commons"
-    }
-  ]
+  "extends": ["github>centic9/actions:renovate"]
 }
